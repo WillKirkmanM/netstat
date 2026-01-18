@@ -1,0 +1,8 @@
+[package]
+name = "netstat"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+netstat2 = "0.11.2"
+sysinfo = "0.37.2"
